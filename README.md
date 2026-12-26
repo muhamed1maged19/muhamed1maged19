@@ -3,6 +3,10 @@
 **Robotics Computing student at Ain Shams University, Cairo.**
 I build autonomous robots with Arduino and Embedded C.
 
+## 💬 Ask me about
+
+Autonomous robots and Embedded C.
+
 ## 🛠 Tech I work with
 
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
